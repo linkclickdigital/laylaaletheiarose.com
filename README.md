@@ -53,7 +53,7 @@ DNS records at the domain registrar (GoDaddy):
 | AAAA | @ | 2606:50c0:8001::153 |
 | AAAA | @ | 2606:50c0:8002::153 |
 | AAAA | @ | 2606:50c0:8003::153 |
-| CNAME | www | haidarj.github.io |
+| CNAME | www | linkclickdigital.github.io |
 
 Remove any other `A` record on `@` (such as GoDaddy's parking record) and turn off domain forwarding. Once GitHub has issued the certificate, tick **Enforce HTTPS** in Settings → Pages.
 
